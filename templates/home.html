@@ -54,7 +54,6 @@
           {% for c in site.currently %}
           <li>{% if c.url %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.text|safe }}&nbsp;<span class="ar" aria-hidden="true">↗</span></a>{% else %}{{ c.text|safe }}{% endif %}</li>
           {% endfor %}
-          <li><a href="{{ prefix }}/teaching/">{{ nav[3].label }}</a> — Sapienza</li>
         </ul>
       </div>
       {% if site.guides %}
