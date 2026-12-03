@@ -58,7 +58,6 @@ selected: [J36, J41, J29, J23, J06]
 
 currently:
   - {text: "Associate Editor, <i>Omega</i>", url: "https://www.sciencedirect.com/journal/omega/about/editorial-board"}
-  - {text: "PC Chair, EUROMIP 2026, Roma", url: "https://www.mixedinteger.org/EUROMIP/2026/"}
   - {text: "Lower bound di Ramsey", url: "https://fabiofurini.github.io/ramsey-number-lower-bounds/"}
   - {text: "Colorazioni di grafi (BPCOL+)", url: "https://fabiofurini.github.io/graph-coloring-viewer/"}
   - {text: "Clique massime esatte (CliMax)", url: "https://fabiofurini.github.io/climax-maximum-clique/"}
