@@ -66,10 +66,10 @@ selected: [J36, J41, J29, J23, J06]
 
 # The "Currently" box on the home page. `url` is optional.
 currently:
-  - {text: "Associate Editor, <i>Omega</i>", url: "https://www.sciencedirect.com/journal/omega"}
+  - {text: "Associate Editor, <i>Omega</i>", url: "https://www.sciencedirect.com/journal/omega/about/editorial-board"}
   - {text: "PC Chair, EUROMIP 2026, Rome", url: "https://www.mixedinteger.org/EUROMIP/2026/"}
   - {text: "Ramsey number lower bounds", url: "https://fabiofurini.github.io/ramsey-number-lower-bounds/"}
-  - {text: "Optimal graph colorings (BPCOL+)", url: "https://fabiofurini.github.io/graph-coloring-viewer/"}
+  - {text: "Graph colorings (BPCOL+)", url: "https://fabiofurini.github.io/graph-coloring-viewer/"}
   - {text: "Exact maximum cliques (CliMax)", url: "https://fabiofurini.github.io/climax-maximum-clique/"}
 
 # Standalone interactive teaching guides (static/<name>/, copied by build.py) are deliberately NOT listed on the home page
