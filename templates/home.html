@@ -41,7 +41,7 @@
   <div class="wrap two-col">
     <div class="prose">
       <p class="eyebrow">{{ t.about }}</p>
-      {% for para in site.bio %}<p>{{ para }}</p>{% endfor %}
+      {% for para in site.bio %}<p>{{ para|safe }}</p>{% endfor %}
     </div>
     <aside>
       <div class="side-box">
