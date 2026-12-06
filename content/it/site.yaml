@@ -63,6 +63,7 @@ currently:
   - {text: "Colorazioni di grafi (BPCOL+)", url: "https://fabiofurini.github.io/graph-coloring-viewer/"}
   - {text: "Clique massime esatte (CliMax)", url: "https://fabiofurini.github.io/climax-maximum-clique/"}
   - {text: "Zaino con precedenze (Macroitems)", url: "https://fabiofurini.github.io/pckp-optimal-faces/"}
+  - {text: "Insiemi stabili pesati in grafi claw-free (MWSS)", url: "https://fabiofurini.github.io/mwss-claw-free/"}
 
 # Standalone interactive teaching guides (static/<name>/, copied by build.py) are deliberately NOT listed on the home page
 # (unlisted, noindex): add a `guides:` list here only to show them again.
