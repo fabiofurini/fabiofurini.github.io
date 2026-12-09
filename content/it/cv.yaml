@@ -49,6 +49,7 @@ industry:
   - {years: "2010 – 2012", partner: "Ferrovie dello Stato", what: "Software per l'ottimizzazione degli orari ferroviari"}
 
 awards:
+  - {years: "2026", role: "Meritorious Reviewer Award", where: "INFORMS Journal on Computing"}
   - {years: "2014 – 2021", role: "Prime d'encadrement doctoral et de recherche (PEDR)", where: "Riconoscimento nazionale francese per ricerca e supervisione"}
   - {years: "2014", role: "Prix Fondation Dauphine de la Publication", where: "Université Paris Dauphine-PSL"}
   - {years: "Attuale", role: "Socio", where: "Mathematical Optimization Society"}
