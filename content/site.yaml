@@ -69,7 +69,7 @@ currently:
   - {text: "Ramsey number lower bounds", url: "https://fabiofurini.github.io/ramsey-number-lower-bounds/"}
   - {text: "Graph colorings (BPCOL+)", url: "https://fabiofurini.github.io/graph-coloring-viewer/"}
   - {text: "Exact maximum cliques (CliMax)", url: "https://fabiofurini.github.io/climax-maximum-clique/"}
-  - {text: "Knapsack with precedences (Macroitems)", url: "https://fabiofurini.github.io/pckp-optimal-faces/"}
+  - {text: "Knapsack with precedences", url: "https://fabiofurini.github.io/pckp-optimal-faces/"}
   - {text: "Weighted stable sets in claw-free graphs (MWSS)", url: "https://fabiofurini.github.io/mwss-claw-free/"}
 
 # Standalone interactive teaching guides (static/<name>/, copied by build.py) are deliberately NOT listed on the home page
