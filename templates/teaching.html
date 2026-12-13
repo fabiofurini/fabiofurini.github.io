@@ -55,7 +55,7 @@
     <div class="card">
       <h3>{{ tool.name }}</h3>
       <p>{{ tool.summary }}</p>
-      {% if tool.note %}<div class="paper">{{ tool.note }}</div>{% endif %}
+      {% if tool.note %}<div class="paper">{{ tool.note }}{% if tool.note_name %} {% if tool.note_url %}<a href="{{ tool.note_url }}" target="_blank" rel="noopener">{{ tool.note_name }}</a>{% else %}{{ tool.note_name }}{% endif %}{% endif %}</div>{% endif %}
       <div class="row"><a class="lk primary" href="{{ tool.url }}" target="_blank" rel="noopener">{{ strings.visit }}</a></div>
     </div>
     {% endfor %}

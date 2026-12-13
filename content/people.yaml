@@ -2,7 +2,7 @@ intro: >-
   Doctoral students and researchers I supervise or have supervised.
 
 current:
-  - {name: Fabio Ciccarelli, role: PhD student, where: "Sapienza University of Rome (ABRO program)", topic: "Exact algorithms for packing problems", url: "https://www.diag.uniroma1.it/users/fabio_ciccarelli"}
+  - {name: Fabio Ciccarelli, role: PhD student, where: "Sapienza University of Rome (ABRO program)", topic: "Exact algorithms for packing problems", url: "https://fabiociccarelli.github.io/"}
 
 alumni:
   - {name: Mingming Zheng, role: Visiting PhD student, where: "Sapienza University of Rome", topic: "Exact algorithms for graph coloring problems", now: "PhD student, Huazhong University of Science and Technology (HUST)"}

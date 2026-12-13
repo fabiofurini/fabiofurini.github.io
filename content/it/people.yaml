@@ -2,7 +2,7 @@ intro: >-
   Dottorandi e ricercatori che seguo o ho seguito.
 
 current:
-  - {name: Fabio Ciccarelli, role: Dottorando, where: "Sapienza Università di Roma, dottorato ABRO", topic: "Algoritmi esatti per problemi di packing", url: "https://www.diag.uniroma1.it/users/fabio_ciccarelli"}
+  - {name: Fabio Ciccarelli, role: Dottorando, where: "Sapienza Università di Roma, dottorato ABRO", topic: "Algoritmi esatti per problemi di packing", url: "https://fabiociccarelli.github.io/"}
 
 alumni:
   - {name: Mingming Zheng, role: Dottoranda in visita, where: "Sapienza Università di Roma", topic: "Algoritmi esatti per la colorazione di grafi", now: "Dottoranda, Huazhong University of Science and Technology (HUST)"}

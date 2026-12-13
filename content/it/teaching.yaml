@@ -369,5 +369,7 @@ tools:
   summary: 'Un banco di lavoro interattivo per gli algoritmi della ricerca operativa: simplesso primale e duale,
     tagli di Gomory e branch-and-bound su piccoli problemi lineari e interi. Ogni pivot, bound, taglio e ramificazione
     resta tracciato in frazioni esatte, e l''esercizio svolto si esporta in LaTeX.'
-  url: https://fciccarelli.com/bomberino
-  note: Realizzato con Fabio Ciccarelli
+  url: https://fabiociccarelli.github.io/bomberino/
+  note: Realizzato con
+  note_name: Fabio Ciccarelli
+  note_url: https://fabiociccarelli.github.io/
