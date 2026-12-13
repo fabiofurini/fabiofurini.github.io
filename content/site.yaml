@@ -66,6 +66,7 @@ selected: [J36, J41, J29, J23, J06]
 
 # The "Currently" box on the home page. `url` is optional.
 currently:
+  - {text: "Exact bin packing (CAPRA)", url: "https://capra-suite.github.io/"}
   - {text: "Ramsey number lower bounds", url: "https://fabiofurini.github.io/ramsey-number-lower-bounds/"}
   - {text: "Graph colorings (BPCOL+)", url: "https://fabiofurini.github.io/graph-coloring-viewer/"}
   - {text: "Exact maximum cliques (CliMax)", url: "https://fabiofurini.github.io/climax-maximum-clique/"}

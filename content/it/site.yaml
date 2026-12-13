@@ -58,6 +58,7 @@ stats:
 selected: [J36, J41, J29, J23, J06]
 
 currently:
+  - {text: "Bin packing esatto (CAPRA)", url: "https://capra-suite.github.io/"}
   - {text: "Lower bound di Ramsey", url: "https://fabiofurini.github.io/ramsey-number-lower-bounds/"}
   - {text: "Colorazioni di grafi (BPCOL+)", url: "https://fabiofurini.github.io/graph-coloring-viewer/"}
   - {text: "Clique massime esatte (CliMax)", url: "https://fabiofurini.github.io/climax-maximum-clique/"}
